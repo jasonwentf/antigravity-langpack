@@ -5230,5 +5230,19 @@
   "review comments": "审查评论",
   "unique name": "唯一名称",
   "unique title": "唯一标题",
-  "valid schedule": "有效定时计划"
+  "valid schedule": "有效定时计划",
+  "e.g. ci.yml,deploy.yml or *": "例如 ci.yml,deploy.yml 或 *",
+  "e.g., https://example.com": "例如：https://example.com",
+  "e.g. App Environment": "例如：应用环境",
+  "e.g. Service API Key": "例如：服务 API 密钥",
+  "e.g., /path/to/file": "例如：/path/to/file",
+  "e.g. main,dev or *": "例如 main,dev 或 *",
+  "e.g., example.com": "例如 example.com",
+  "username:password": "用户名:密码",
+  "e.g. google or *": "例如 google 或 *",
+  "e.g. Api-Token": "例如：Api-Token",
+  "e.g., npm test": "例如：npm test",
+  "#1 Primary": "#1 首选",
+  "e.g., curl": "例如：curl",
+  "e.g. work": "例如：工作"
 }

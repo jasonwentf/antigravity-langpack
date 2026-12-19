@@ -5230,5 +5230,19 @@
   "review comments": "समीक्षा टिप्पणियाँ",
   "unique name": "अद्वितीय नाम",
   "unique title": "अद्वितीय शीर्षक",
-  "valid schedule": "मान्य शेड्यूल"
+  "valid schedule": "मान्य शेड्यूल",
+  "e.g. ci.yml,deploy.yml or *": "जैसे, ci.yml,deploy.yml या *",
+  "e.g., https://example.com": "जैसे, https://example.com",
+  "e.g. App Environment": "जैसे, ऐप एनवायरमेंट",
+  "e.g. Service API Key": "जैसे, सर्विस API कुंजी",
+  "e.g., /path/to/file": "जैसे, /path/to/file",
+  "e.g. main,dev or *": "जैसे, main,dev या *",
+  "e.g., example.com": "जैसे, example.com",
+  "username:password": "यूज़रनेम:पासवर्ड",
+  "e.g. google or *": "जैसे, google या *",
+  "e.g. Api-Token": "जैसे, Api-Token",
+  "e.g., npm test": "जैसे, npm test",
+  "#1 Primary": "#1 मुख्य",
+  "e.g., curl": "जैसे, curl",
+  "e.g. work": "जैसे, काम"
 }

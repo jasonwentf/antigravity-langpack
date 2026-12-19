@@ -5230,5 +5230,19 @@
   "review comments": "commenti di revisione",
   "unique name": "nome univoco",
   "unique title": "titolo univoco",
-  "valid schedule": "pianificazione valida"
+  "valid schedule": "pianificazione valida",
+  "e.g. ci.yml,deploy.yml or *": "ad es. ci.yml,deploy.yml o *",
+  "e.g., https://example.com": "ad es. https://example.com",
+  "e.g. App Environment": "ad es. Ambiente app",
+  "e.g. Service API Key": "ad es. Chiave API del servizio",
+  "e.g., /path/to/file": "ad es. /path/to/file",
+  "e.g. main,dev or *": "ad es. main,dev o *",
+  "e.g., example.com": "ad es. example.com",
+  "username:password": "utente:password",
+  "e.g. google or *": "ad es. google o *",
+  "e.g. Api-Token": "ad es. Api-Token",
+  "e.g., npm test": "ad es. npm test",
+  "#1 Primary": "#1 Principale",
+  "e.g., curl": "ad es. curl",
+  "e.g. work": "ad es. lavoro"
 }

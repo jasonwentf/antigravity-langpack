@@ -5230,5 +5230,19 @@
   "review comments": "檢閱註解",
   "unique name": "唯一名稱",
   "unique title": "唯一標題",
-  "valid schedule": "有效排程"
+  "valid schedule": "有效排程",
+  "e.g. ci.yml,deploy.yml or *": "例如 ci.yml,deploy.yml 或 *",
+  "e.g., https://example.com": "例如：https://example.com",
+  "e.g. App Environment": "例如：應用程式環境",
+  "e.g. Service API Key": "例如：服務 API 金鑰",
+  "e.g., /path/to/file": "例如：/path/to/file",
+  "e.g. main,dev or *": "例如 main,dev 或 *",
+  "e.g., example.com": "例如：example.com",
+  "username:password": "使用者名稱:密碼",
+  "e.g. google or *": "例如 google 或 *",
+  "e.g. Api-Token": "例如：Api-Token",
+  "e.g., npm test": "例如：npm test",
+  "#1 Primary": "#1 主要",
+  "e.g., curl": "例如：curl",
+  "e.g. work": "例如：工作"
 }

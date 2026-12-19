@@ -5230,5 +5230,19 @@
   "review comments": "комментарии проверки",
   "unique name": "уникальное имя",
   "unique title": "уникальное название",
-  "valid schedule": "корректное расписание"
+  "valid schedule": "корректное расписание",
+  "e.g. ci.yml,deploy.yml or *": "например, ci.yml,deploy.yml или *",
+  "e.g., https://example.com": "Например: https://example.com",
+  "e.g. App Environment": "Например, Среда приложения",
+  "e.g. Service API Key": "Например, Ключ API сервиса",
+  "e.g., /path/to/file": "Например: /path/to/file",
+  "e.g. main,dev or *": "например, main,dev или *",
+  "e.g., example.com": "Например: example.com",
+  "username:password": "логин:пароль",
+  "e.g. google or *": "например, google или *",
+  "e.g. Api-Token": "Например, Api-Token",
+  "e.g., npm test": "Например: npm test",
+  "#1 Primary": "№ 1 (основной)",
+  "e.g., curl": "Например: curl",
+  "e.g. work": "напр., работа"
 }

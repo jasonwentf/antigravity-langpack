@@ -5230,5 +5230,19 @@
   "review comments": "리뷰 댓글",
   "unique name": "고유한 이름",
   "unique title": "고유한 제목",
-  "valid schedule": "유효한 일정"
+  "valid schedule": "유효한 일정",
+  "e.g. ci.yml,deploy.yml or *": "예: ci.yml,deploy.yml 또는 *",
+  "e.g., https://example.com": "예: https://example.com",
+  "e.g. App Environment": "예: 앱 환경",
+  "e.g. Service API Key": "예: 서비스 API 키",
+  "e.g., /path/to/file": "예: /path/to/file",
+  "e.g. main,dev or *": "예: main,dev 또는 *",
+  "e.g., example.com": "예: example.com",
+  "username:password": "사용자 이름:비밀번호",
+  "e.g. google or *": "예: google 또는 *",
+  "e.g. Api-Token": "예: Api-Token",
+  "e.g., npm test": "예: npm test",
+  "#1 Primary": "1순위 기본",
+  "e.g., curl": "예: curl",
+  "e.g. work": "예: 직장"
 }

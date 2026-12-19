@@ -5230,5 +5230,19 @@
   "review comments": "komentar tinjauan",
   "unique name": "nama unik",
   "unique title": "judul unik",
-  "valid schedule": "jadwal valid"
+  "valid schedule": "jadwal valid",
+  "e.g. ci.yml,deploy.yml or *": "mis. ci.yml,deploy.yml atau *",
+  "e.g., https://example.com": "mis. https://example.com",
+  "e.g. App Environment": "mis. Lingkungan Aplikasi",
+  "e.g. Service API Key": "mis. Kunci API Layanan",
+  "e.g., /path/to/file": "mis. /path/to/file",
+  "e.g. main,dev or *": "mis. main,dev atau *",
+  "e.g., example.com": "mis. example.com",
+  "username:password": "nama_pengguna:sandi",
+  "e.g. google or *": "mis. google atau *",
+  "e.g. Api-Token": "mis. Api-Token",
+  "e.g., npm test": "mis. npm test",
+  "#1 Primary": "#1 Utama",
+  "e.g., curl": "mis. curl",
+  "e.g. work": "mis. kantor"
 }

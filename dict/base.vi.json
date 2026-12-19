@@ -5230,5 +5230,19 @@
   "review comments": "bình luận xem xét",
   "unique name": "tên duy nhất",
   "unique title": "tiêu đề duy nhất",
-  "valid schedule": "lịch trình hợp lệ"
+  "valid schedule": "lịch trình hợp lệ",
+  "e.g. ci.yml,deploy.yml or *": "ví dụ: ci.yml,deploy.yml hoặc *",
+  "e.g., https://example.com": "ví dụ: https://example.com",
+  "e.g. App Environment": "ví dụ: Môi trường ứng dụng",
+  "e.g. Service API Key": "ví dụ: Khoá API dịch vụ",
+  "e.g., /path/to/file": "ví dụ: /path/to/file",
+  "e.g. main,dev or *": "ví dụ: main,dev hoặc *",
+  "e.g., example.com": "ví dụ: example.com",
+  "username:password": "tên người dùng:mật khẩu",
+  "e.g. google or *": "ví dụ: google hoặc *",
+  "e.g. Api-Token": "ví dụ: Api-Token",
+  "e.g., npm test": "ví dụ: npm test",
+  "#1 Primary": "#1 Chính",
+  "e.g., curl": "ví dụ: curl",
+  "e.g. work": "ví dụ: công việc"
 }

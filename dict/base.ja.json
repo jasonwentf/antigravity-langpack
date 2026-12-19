@@ -5230,5 +5230,19 @@
   "review comments": "レビューコメント",
   "unique name": "一意の名前",
   "unique title": "一意のタイトル",
-  "valid schedule": "有効なスケジュール"
+  "valid schedule": "有効なスケジュール",
+  "e.g. ci.yml,deploy.yml or *": "例: ci.yml,deploy.yml または *",
+  "e.g., https://example.com": "例: https://example.com",
+  "e.g. App Environment": "例: アプリ環境",
+  "e.g. Service API Key": "例: サービス API キー",
+  "e.g., /path/to/file": "例: /path/to/file",
+  "e.g. main,dev or *": "例: main,dev または *",
+  "e.g., example.com": "例: example.com",
+  "username:password": "ユーザー名:パスワード",
+  "e.g. google or *": "例: google または *",
+  "e.g. Api-Token": "例: Api-Token",
+  "e.g., npm test": "例: npm test",
+  "#1 Primary": "#1 メイン",
+  "e.g., curl": "例: curl",
+  "e.g. work": "例: 仕事用"
 }

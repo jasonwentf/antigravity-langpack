@@ -5230,5 +5230,19 @@
   "review comments": "ความคิดเห็นการตรวจสอบ",
   "unique name": "ชื่อที่ไม่ซ้ำกัน",
   "unique title": "หัวข้อที่ไม่ซ้ำกัน",
-  "valid schedule": "กำหนดการที่ถูกต้อง"
+  "valid schedule": "กำหนดการที่ถูกต้อง",
+  "e.g. ci.yml,deploy.yml or *": "เช่น ci.yml,deploy.yml หรือ *",
+  "e.g., https://example.com": "เช่น https://example.com",
+  "e.g. App Environment": "เช่น สภาพแวดล้อมของแอป",
+  "e.g. Service API Key": "เช่น คีย์ API ของบริการ",
+  "e.g., /path/to/file": "เช่น /path/to/file",
+  "e.g. main,dev or *": "เช่น main,dev หรือ *",
+  "e.g., example.com": "เช่น example.com",
+  "username:password": "ชื่อผู้ใช้:รหัสผ่าน",
+  "e.g. google or *": "เช่น google หรือ *",
+  "e.g. Api-Token": "เช่น Api-Token",
+  "e.g., npm test": "เช่น npm test",
+  "#1 Primary": "#1 หลัก",
+  "e.g., curl": "เช่น curl",
+  "e.g. work": "เช่น งาน"
 }

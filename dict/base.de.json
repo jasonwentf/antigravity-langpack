@@ -5230,5 +5230,19 @@
   "review comments": "Review-Kommentare",
   "unique name": "eindeutiger Name",
   "unique title": "eindeutiger Titel",
-  "valid schedule": "gültiger Zeitplan"
+  "valid schedule": "gültiger Zeitplan",
+  "e.g. ci.yml,deploy.yml or *": "z. B. ci.yml,deploy.yml oder *",
+  "e.g., https://example.com": "z. B. https://example.com",
+  "e.g. App Environment": "z. B. App-Umgebung",
+  "e.g. Service API Key": "z. B. Service-API-Schlüssel",
+  "e.g., /path/to/file": "z. B. /path/to/file",
+  "e.g. main,dev or *": "z. B. main,dev oder *",
+  "e.g., example.com": "z. B. example.com",
+  "username:password": "Nutzername:Passwort",
+  "e.g. google or *": "z. B. google oder *",
+  "e.g. Api-Token": "z. B. Api-Token",
+  "e.g., npm test": "z. B. npm test",
+  "#1 Primary": "#1 Primär",
+  "e.g., curl": "z. B. curl",
+  "e.g. work": "z. B. Arbeit"
 }
